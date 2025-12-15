@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A/L Student Dashboard - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <img src="https://img.icons8.com/color/96/000000/student-male.png" alt="Student Icon">
+            <h1>G.C.E (A/L) Student Portal</h1>
+            <p>Login to access your examination dashboard</p>
+        </div>
+        
+        <div class="auth-box">
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail"><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    <span class="toggle-password" id="toggleLoginPassword">
+                        <i class="fas fa-eye"></i>
+                    </span>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="auth-btn">Login</button>
+                
+                <div class="auth-footer">
+                    <p>Don't have an account? <a href="register.html">Register here</a></p>
+                    <p><a href="index.html">Continue as guest</a></p>
+                </div>
+            </form>
+        </div>
+        
+        <div class="auth-info">
+            <h3>Features for A/L Students:</h3>
+            <ul>
+                <li><i class="fas fa-chart-line"></i> Track your study progress</li>
+                <li><i class="fas fa-calendar-alt"></i> View exam schedule</li>
+                <li><i class="fas fa-book-open"></i> Access study materials</li>
+                <li><i class="fas fa-clipboard-check"></i> Practice with past papers</li>
+                <li><i class="fas fa-bell"></i> Get important notifications</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

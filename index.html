@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A/L Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <img src="https://img.icons8.com/color/96/000000/student-male.png" alt="Student Icon">
+                <div class="logo-text">
+                    <h1>G.C.E (A/L) Dashboard</h1>
+                    <p>Advanced Level Examination Portal</p>
+                </div>
+            </div>
+            
+            <div class="header-controls">
+                <div class="notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-profile">
+                    <img src="https://img.icons8.com/color/96/000000/user-male-circle.png" alt="User">
+                    <span id="userName">Guest User</span>
+                    <div class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="main-content">
+            <!-- Sidebar -->
+            <nav class="sidebar">
+                <ul class="sidebar-menu">
+                    <li class="active"><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> Exam Schedule</a></li>
+                    <li><a href="#"><i class="fas fa-book-open"></i> Study Materials</a></li>
+                    <li><a href="#"><i class="fas fa-clipboard-check"></i> Past Papers</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Progress Tracker</a></li>
+                    <li><a href="#"><i class="fas fa-question-circle"></i> Resources</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+                
+                <div class="sidebar-footer">
+                    <div class="countdown">
+                        <h4>Days to A/L Exams</h4>
+                        <div id="countdown-timer">187</div>
+                    </div>
+                    <a href="login.html" class="btn-login">Login to Save Progress</a>
+                </div>
+            </nav>
+            
+            <!-- Main Content Area -->
+            <div class="content-area">
+                <!-- Welcome Banner -->
+                <section class="welcome-banner">
+                    <div class="welcome-text">
+                        <h2>Welcome to Your A/L Dashboard, <span id="displayName">Student</span>!</h2>
+                        <p>Track your progress, access study materials, and prepare effectively for your G.C.E Advanced Level examinations.</p>
+                    </div>
+                    <div class="date-info">
+                        <div class="current-date" id="currentDate"></div>
+                        <div class="stream-badge" id="streamBadge">Physical Science</div>
+                    </div>
+                </section>
+                
+                <!-- Quick Stats -->
+                <section class="stats-section">
+                    <h3><i class="fas fa-chart-bar"></i> Quick Overview</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #4e73df;">
+                                <i class="fas fa-book-reader"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Subjects</h4>
+                                <div class="stat-value">4</div>
+                                <p>You're studying</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #1cc88a;">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Completed</h4>
+                                <div class="stat-value">24</div>
+                                <p>Past papers solved</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #36b9cc;">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Study Hours</h4>
+                                <div class="stat-value">156</div>
+                                <p>This month</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #f6c23e;">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Target Score</h4>
+                                <div class="stat-value">3A's</div>
+                                <p>Your goal</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Main Content Grid -->
+                <div class="content-grid">
+                    <!-- Left Column -->
+                    <div class="left-column">
+                        <!-- Upcoming Exams -->
+                        <section class="content-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-calendar-alt"></i> Upcoming Exams</h3>
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                            <div class="card-content">
+                                <div class="exam-item">
+                                    <div class="exam-date">
+                                        <div class="exam-day">15</div>
+                                        <div class="exam-month">Nov</div>
+                                    </div>
+                                    <div class="exam-details">
+                                        <h4>Chemistry - Paper I</h4>
+                                        <p>9:00 AM - 12:00 PM</p>
+                                        <span class="exam-tag">Physical Science</span>
+                                    </div>
+                                    <div class="exam-status">
+                                        <div class="progress-ring">
+                                            <svg width="60" height="60">
+                                                <circle class="progress-ring-bg" cx="30" cy="30" r="25"></circle>
+                                                <circle class="progress-ring-circle" cx="30" cy="30" r="25" stroke-dasharray="157" stroke-dashoffset="47.1"></circle>
+                                            </svg>
+                                            <span class="progress-text">70%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="exam-item">
+                                    <div class="exam-date">
+                                        <div class="exam-day">18</div>
+                                        <div class="exam-month">Nov</div>
+                                    </div>
+                                    <div class="exam-details">
+                                        <h4>Physics - Paper II</h4>
+                                        <p>9:00 AM - 12:00 PM</p>
+                                        <span class="exam-tag">Physical Science</span>
+                                    </div>
+                                    <div class="exam-status">
+                                        <div class="progress-ring">
+                                            <svg width="60" height="60">
+                                                <circle class="progress-ring-bg" cx="30" cy="30" r="25"></circle>
+                                                <circle class="progress-ring-circle" cx="30" cy="30" r="25" stroke-dasharray="157" stroke-dashoffset="78.5"></circle>
+                                            </svg>
+                                            <span class="progress-text">50%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="exam-item">
+                                    <div class="exam-date">
+                                        <div class="exam-day">22</div>
+                                        <div class="exam-month">Nov</div>
+                                    </div>
+                                    <div class="exam-details">
+                                        <h4>Combined Mathematics</h4>
+                                        <p>9:00 AM - 12:00 PM</p>
+                                        <span class="exam-tag">Common Subject</span>
+                                    </div>
+                                    <div class="exam-status">
+                                        <div class="progress-ring">
+                                            <svg width="60" height="60">
+                                                <circle class="progress-ring-bg" cx="30" cy="30" r="25"></circle>
+                                                <circle class="progress-ring-circle" cx="30" cy="30" r="25" stroke-dasharray="157" stroke-dashoffset="31.4"></circle>
+                                            </svg>
+                                            <span class="progress-text">80%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        
+                        <!-- Study Progress -->
+                        <section class="content-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-chart-line"></i> Study Progress</h3>
+                                <a href="#" class="view-all">Details</a>
+                            </div>
+                            <div class="card-content">
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <h4>Chemistry</h4>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%; background-color: #4e73df;"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <h4>Physics</h4>
+                                        <span>62%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 62%; background-color: #1cc88a;"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <h4>Combined Maths</h4>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%; background-color: #f6c23e;"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="progress-item">
+                                    <div class="progress-info">
+                                        <h4>General English</h4>
+                                        <span>45%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 45%; background-color: #e74a3b;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    
+                    <!-- Right Column -->
+                    <div class="right-column">
+                        <!-- Notifications -->
+                        <section class="content-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-bell"></i> Notifications</h3>
+                                <a href="#" class="view-all">Clear All</a>
+                            </div>
+                            <div class="card-content notifications">
+                                <div class="notification-item unread">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-exclamation-circle"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>Exam Schedule Updated</h4>
+                                        <p>Chemistry Paper I date has been changed to Nov 18</p>
+                                        <span class="notification-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item unread">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-file-pdf"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>New Past Paper Added</h4>
+                                        <p>2022 Physics Paper II marking scheme is now available</p>
+                                        <span class="notification-time">1 day ago</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>Weekly Progress Report</h4>
+                                        <p>Your study hours increased by 15% this week</p>
+                                        <span class="notification-time">3 days ago</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-user-graduate"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <h4>University Applications</h4>
+                                        <p>Reminder: University applications close in 30 days</p>
+                                        <span class="notification-time">5 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        
+                        <!-- Quick Links -->
+                        <section class="content-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-link"></i> Quick Links</h3>
+                            </div>
+                            <div class="card-content quick-links">
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-download"></i>
+                                    <span>Download Syllabus</span>
+                                </a>
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Study Planner</span>
+                                </a>
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-question"></i>
+                                    <span>Practice Questions</span>
+                                </a>
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-video"></i>
+                                    <span>Video Lessons</span>
+                                </a>
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-calendar-plus"></i>
+                                    <span>Add Study Session</span>
+                                </a>
+                                <a href="#" class="quick-link">
+                                    <i class="fas fa-chart-pie"></i>
+                                    <span>Performance Analytics</span>
+                                </a>
+                            </div>
+                        </section>
+                        
+                        <!-- Daily Motivation -->
+                        <section class="content-card motivation-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-quote-left"></i> Daily Motivation</h3>
+                            </div>
+                            <div class="card-content">
+                                <p class="motivation-text">"Success is the sum of small efforts, repeated day in and day out." - Robert Collier</p>
+                                <div class="motivation-tip">
+                                    <h4><i class="fas fa-lightbulb"></i> Study Tip:</h4>
+                                    <p>Practice past papers under timed conditions to improve your time management during exams.</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>G.C.E (A/L) Examination Dashboard &copy; 2023 | Designed for Sri Lankan A/L Students</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Contact Support</a>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
